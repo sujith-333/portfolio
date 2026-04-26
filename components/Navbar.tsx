@@ -49,12 +49,12 @@ export default function Navbar() {
       {/* Center — terminal style */}
       <div style={{
         display: "flex", alignItems: "center", gap: "0.5rem",
-        fontFamily: "monospace", fontSize: "0.7rem", color: "#2e2e3e",
+        fontFamily: "monospace", fontSize: "1rem", color: "#9898b0",
       }}>
-        <span style={{ color: "#7fffb2" }}>▶</span>
-        <span>portfolio.exe</span>
+        <span style={{ color: "#7fffb2", fontSize: "1.2rem" }}>▶</span>
+        <span style={{ color: "#f0f0f5", letterSpacing: "0.1em" }}>portfolio.exe</span>
         <span style={{
-          display: "inline-block", width: "8px", height: "2px",
+          display: "inline-block", width: "10px", height: "3px",
           background: "#7fffb2",
           animation: "blink 1s step-end infinite",
         }} />
@@ -95,7 +95,28 @@ export default function Navbar() {
             )}
           </motion.a>
         ))}
-
+        {/* Resume button */}
+        <motion.a
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          whileHover={{ scale: 1.05 }}
+          style={{
+            fontFamily: "monospace",
+            fontSize: "0.7rem",
+            letterSpacing: "0.15em",
+            textTransform: "uppercase",
+            textDecoration: "none",
+            color: "#9898b0",
+            transition: "color 0.2s",
+            position: "relative",
+          }}
+          onMouseEnter={e => e.currentTarget.style.color = "#7fffb2"}
+          onMouseLeave={e => e.currentTarget.style.color = "#9898b0"}>
+          <span style={{ color: "#2e2e3e" }}>04_</span>
+          Resume
+        </motion.a>
+        
         {/* Hire me badge */}
         <motion.a
           href="#contact"

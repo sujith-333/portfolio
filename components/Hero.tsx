@@ -2,7 +2,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
-const roles = ["Full-Stack Developer", "UI Engineer", "Open Source Contributor", "Problem Solver"];
+const roles = ["Full-Stack Developer", "UI Engineer",  "Problem Solver"];
 
 export default function Hero() {
   const ref = useRef<HTMLDivElement>(null);
@@ -190,8 +190,8 @@ export default function Hero() {
             fontSize: "0.95rem", lineHeight: 1.8,
             color: "#9898b0", marginBottom: "3rem",
           }}>
-          I build fast, accessible, and beautifully crafted web experiences.
-          Passionate about clean code, design systems, and shipping things that matter.
+          Undergrad student at IIITDM Kurnool, passionate about full-stack 
+          web development and building things that make a difference.
         </motion.p>
 
         <motion.div

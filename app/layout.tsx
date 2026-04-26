@@ -15,7 +15,7 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Your Name — Developer",
+  title: "V V S Sujith's    Portfolio",
   description: "Full-stack developer crafting digital experiences",
 };
 
